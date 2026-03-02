@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Pinterest Downloader</h1>
+    <div class="header-actions">
+      <span id="imageCount" class="count">0 images</span>
+      <button id="rescanBtn" class="btn btn-secondary" title="Re-scan page for new pins">Re-scan</button>
+    </div>
+  </div>
+
+  <div id="errorMsg" class="error" hidden></div>
+
+  <div id="controls" class="controls" hidden>
+    <label class="select-all">
+      <input type="checkbox" id="selectAll" checked>
+      <span>Select All</span>
+    </label>
+    <div class="btn-group">
+      <button id="downloadBtn" class="btn btn-primary">Download (0)</button>
+      <button id="zipBtn" class="btn btn-primary btn-zip">ZIP (0)</button>
+    </div>
+  </div>
+
+  <div id="progressContainer" class="progress-container" hidden>
+    <div class="progress-bar">
+      <div id="progressFill" class="progress-fill"></div>
+    </div>
+    <span id="progressText" class="progress-text">0 / 0</span>
+  </div>
+
+  <div id="grid" class="grid"></div>
+
+  <div id="scrollHint" class="scroll-hint" hidden>
+    Scroll down on the Pinterest page to load more pins, then click <strong>Re-scan</strong>.
+  </div>
+
+  <script src="zip.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

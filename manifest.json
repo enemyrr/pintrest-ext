@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Pinterest Board Image Downloader",
+  "version": "1.0.0",
+  "description": "Download all pin images from a Pinterest board in highest resolution",
+  "permissions": ["activeTab", "downloads"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.pinterest.com/*",
+        "*://*.pinterest.se/*",
+        "*://*.pinterest.co.uk/*",
+        "*://*.pinterest.de/*",
+        "*://*.pinterest.fr/*",
+        "*://*.pinterest.es/*",
+        "*://*.pinterest.it/*",
+        "*://*.pinterest.pt/*",
+        "*://*.pinterest.nl/*",
+        "*://*.pinterest.at/*",
+        "*://*.pinterest.ch/*",
+        "*://*.pinterest.ca/*",
+        "*://*.pinterest.com.au/*",
+        "*://*.pinterest.co.kr/*",
+        "*://*.pinterest.jp/*",
+        "*://*.pinterest.com.mx/*",
+        "*://*.pinterest.dk/*",
+        "*://*.pinterest.nz/*",
+        "*://*.pinterest.ie/*",
+        "*://*.pinterest.ru/*",
+        "*://*.pinterest.ph/*",
+        "*://*.pinterest.cl/*",
+        "*://*.pinterest.co.at/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
